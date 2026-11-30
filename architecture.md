@@ -14,6 +14,12 @@ Nei report anagrafici e dei tag che non espongono CLIEID, il nominativo e il rep
 
 Scorte, dotazioni e persone sono entità distinte. Tag, capo fisico e assegnazione devono avere identità e storici separati.
 
+## Divise operatori: taglie
+
+Requisito raccolto il 30 novembre 2026, da implementare: ogni capo dell'archivio Divise deve avere la propria taglia, consultabile nella scheda del capo e nella dotazione dell'operatore assegnatario.
+
+La taglia è riferita al singolo capo e al suo articolo: lo stesso operatore può avere, per esempio, una giacca M e pantaloni 48. Devono essere conservate sia taglie alfabetiche sia numeriche. Una taglia non ancora disponibile resta "non indicata", senza dedurla dal nominativo o dal tag RFID.
+
 ## Movimenti
 
 Il report di movimento associa un ingresso e/o un'uscita al tag. L'acquisizione conserva la riga originale. Le registrazioni normalizzate mantengono la precisione disponibile: una data priva di ora resta una data, senza generare un orario fittizio.
